@@ -1,16 +1,13 @@
-## Hi there 👋
+<img src="assets/rain.jpg" width="100%" alt="Sldxy · Data Science &amp; Computer Science Engineering Student | Full-Stack Developer | AI Enthusiast. A hiker in the rain.">
 
-<!--
-**Sldxy/Sldxy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="assets/header.svg" width="100%" alt="Data Science &amp; CS Engineering Student · Full-Stack Developer · AI Enthusiast">
 
-Here are some ideas to get you started:
+<p align="center"><em>My favorite place is a mountain trail in the rain. This one follows my GitHub activity, week by week.</em></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<!-- trail:start -->
+<a href="https://github.com/Sldxy?tab=repositories&amp;sort=pushed"><img src="assets/route.svg" width="100%" alt="My route from data to models to applications. Browse my public repositories."></a>
+<!-- trail:end -->
+
+<p align="center"><a href="https://github.com/Sldxy?tab=repositories&amp;sort=pushed">Explore all repositories</a> &nbsp; · &nbsp; <a href="scripts/trail.py">How the trail is drawn</a></p>
+
+<img src="assets/footer.svg" width="100%" alt="See you on the trail.">

@@ -5,7 +5,9 @@
 <p align="center"><em>My favorite place is a mountain trail in the rain. This one follows my GitHub activity, week by week.</em></p>
 
 <!-- trail:start -->
-<a href="https://github.com/Sldxy?tab=repositories&amp;sort=pushed"><img src="assets/route.svg" width="100%" alt="My route from data to models to applications. Browse my public repositories."></a>
+
+<a href="https://github.com/Sldxy?tab=repositories&amp;sort=pushed"><img src="assets/ridge.svg" width="100%" alt="3 contributions over 26 weeks. Highest weekly count: 3."></a>
+
 <!-- trail:end -->
 
 <p align="center"><a href="https://github.com/Sldxy?tab=repositories&amp;sort=pushed">Explore all repositories</a> &nbsp; · &nbsp; <a href="scripts/trail.py">How the trail is drawn</a></p>
